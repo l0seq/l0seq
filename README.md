@@ -2,8 +2,8 @@
 
 
 #### Status
-
 Don't working in CS anymore, still doing OSS on my free time.
+
 ---
 
 #### Contact
